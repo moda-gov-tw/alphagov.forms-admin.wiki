@@ -1,1 +1,1 @@
-Welcome to the alphagov.forms-admin wiki!
+- [Setup](Setup)
